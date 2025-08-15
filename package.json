@@ -1,0 +1,31 @@
+{
+  "name": "vibepad",
+  "version": "1.0.0",
+  "description": "Left-pad strings using the power of Anthropic's Claude AI ✨",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "leftpad",
+    "pad",
+    "string",
+    "anthropic",
+    "ai",
+    "claude",
+    "vibe"
+  ],
+  "author": "Geoffrey Huntley",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ghuntley/vibepad.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ghuntley/vibepad/issues"
+  },
+  "homepage": "https://github.com/ghuntley/vibepad#readme"
+}
